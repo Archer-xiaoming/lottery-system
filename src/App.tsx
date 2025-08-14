@@ -11,7 +11,7 @@ import ProtectedRoute from '@/components/ProtectedRoute'
 
 function App() {
   return (
-    <Router>
+    <Router basename={process.env.NODE_ENV === 'production' ? '/lottery-system' : '/'}>
       <div className="min-h-screen bg-gradient-to-br from-red-400 via-orange-400 to-yellow-400">
         <Routes>
           <Route path="/" element={<Home />} />
